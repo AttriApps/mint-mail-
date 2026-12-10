@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MintMail — Free Local-First Android Email Beta</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(circle at 80% 0%, rgba(16,185,129,0.14), transparent 45%), #080B0A; color: #F1F7F4; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    main { max-width: 880px; margin: 0 auto; padding: 48px 20px 80px; }
+    .badge { display: inline-block; background: #17211C; color: #34D399; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px; }
+    h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 14px; }
+    .lead { font-size: 17px; color: #A1B4AB; max-width: 640px; margin: 0 0 28px; }
+    .cta-card { background: #0F1512; border-radius: 20px; padding: 24px; margin: 24px 0 36px; }
+    .cta-card h2 { margin: 0 0 12px; font-size: 20px; color: #34D399; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 12px 20px; border-radius: 12px; }
+    .btn-primary { background: #10B981; color: #022C22; }
+    .btn-secondary { background: #17211C; color: #34D399; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 28px 0; }
+    .feat { background: #0F1512; border-radius: 16px; padding: 18px; }
+    .feat h3 { margin: 0 0 6px; font-size: 16px; color: #F1F7F4; }
+    .feat p { margin: 0; font-size: 14px; color: #A1B4AB; }
+    footer { margin-top: 48px; color: #6B8076; font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 16px; }
+    footer a { color: #34D399; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Free Android Closed Beta · Zero Ads · Zero Subscriptions</span>
+    <h1>MintMail — Local-First Weightless Email</h1>
+    <p class="lead">Built to beat paid cloud-proxy email apps: hardware-encrypted on-device credentials, instant offline SQLite FTS5 search, transparent 3-option Screener (Inbox / Feed / Mute), and 10-second swipe Undo.</p>
+    <div class="cta-card">
+      <h2>Try MintMail Free Before Public Release</h2>
+      <p style="color:#A1B4AB;margin:0">No email login needed to evaluate — tap <strong>Explore Demo Inbox (Offline 5,000 Threads)</strong> on launch!</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://play.google.com/apps/testing/com.mintmail.client">Opt In on Google Play (Web)</a>
+        <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.mintmail.client">Install on Android Play Store</a>
+        <a class="btn btn-secondary" href="https://github.com/AttriApps/mint-mail-/issues">Report Bugs / Feedback</a>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="feat"><h3>Local SQLite FTS5</h3><p>Search subjects, senders, and cached bodies across all accounts offline in milliseconds.</p></div>
+      <div class="feat"><h3>Transparent Screener</h3><p>Swipe right to route anyone to Inbox, Feed, or Mute — always inspect why it landed there.</p></div>
+      <div class="feat"><h3>10-Second Undo</h3><p>Swipe left to archive with a calm 10-second reversible undo bar and zero modal dialogs.</p></div>
+      <div class="feat"><h3>Privacy by Default</h3><p>Android Keystore AES-256-GCM credentials, 1x1 tracker stripping, and per-sender image allowlists.</p></div>
+    </div>
+    <footer>
+      <span>Package: <code>com.mintmail.client</code></span>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="https://github.com/AttriApps/mint-mail-">GitHub Repository</a>
+      <a href="mailto:mohitattrig5@gmail.com">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>
