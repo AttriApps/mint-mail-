@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MintMail — Local-First, Weightless Email for Android</title>
-  <meta name="description" content="Fast, local-first Android email client with native SQLite FTS5 offline search, transparent Inbox/Feed/Mute screener, 10-second Undo, and zero ads or cloud credential proxying. Try the free beta!">
+  <title>MintMail v10 — Local-First, Weightless Email for Android</title>
+  <meta name="description" content="Fast, local-first Android email client with Open-Source Auto-Filters (EasyPrivacy, RFC 5228 Sieve, Mozilla ISPDB), native SQLite FTS5 offline search, RFC 5322 threading, on-device OAuth 2.0 PKCE, and zero ads.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="MintMail — Local-First Email Built to Beat Paid Mail Apps">
-  <meta property="og:description" content="Zero ads, zero subscriptions, zero cloud proxies. On-device Android Keystore encryption, instant SQLite FTS5 search, 10s Undo, and transparent sender screening. Try the free Android beta!">
+  <meta property="og:title" content="MintMail v10 — Local-First Email Built to Beat Paid Mail Apps">
+  <meta property="og:description" content="Zero ads, zero subscriptions, zero cloud proxies. Open-source auto-filters, RFC 5228 Sieve, 70+ trackers stripped, instant SQLite FTS5 search, spring animations & Dark/Light themes. Try the free Android beta!">
   <meta property="og:url" content="https://attriapps.github.io/mint-mail-/">
   <meta property="og:image" content="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/feature-graphic-1024x500.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MintMail — Local-First Weightless Email for Android">
-  <meta name="twitter:description" content="Instant offline SQLite FTS5 search, transparent Inbox/Feed/Mute screener, 10s Undo, tracking-pixel shield & zero ads. Join the free Android beta.">
+  <meta name="twitter:title" content="MintMail v10 — Local-First Weightless Email for Android">
+  <meta name="twitter:description" content="Open-source auto-filters, RFC 5228 Sieve, instant SQLite FTS5 search, 10s Undo, 70+ trackers stripped & zero ads. Join the free Android beta.">
   <meta name="twitter:image" content="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/feature-graphic-1024x500.png">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/app-icon-512x512.png">
   <style>
@@ -60,7 +60,6 @@
     }
     .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
-    /* Hero */
     .hero { padding: 64px 0 42px; text-align: center; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
@@ -77,7 +76,7 @@
     h1 span { color: var(--mint); }
     .subtitle {
       font-size: clamp(16px, 2.2vw, 19px); color: var(--ink2);
-      max-width: 680px; margin: 0 auto 28px;
+      max-width: 700px; margin: 0 auto 28px;
     }
     .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
     .btn {
@@ -100,7 +99,6 @@
     }
     .banner-wrap img { display: block; width: 100%; height: auto; }
 
-    /* Sections */
     section { padding: 54px 0; }
     .sec-head { text-align: center; max-width: 680px; margin: 0 auto 34px; }
     .sec-tag {
@@ -110,7 +108,6 @@
     .sec-head h2 { font-size: clamp(26px, 3.8vw, 38px); letter-spacing: -0.025em; line-height: 1.15; margin-bottom: 10px; }
     .sec-head p { color: var(--ink2); font-size: 15.5px; }
 
-    /* Join Beta Steps */
     .beta-box {
       background: var(--s1); border-radius: 24px; padding: 30px;
       display: grid; gap: 22px;
@@ -130,7 +127,6 @@
     }
     .demo-callout strong { color: var(--mint); }
 
-    /* Screenshots Gallery */
     .shots-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px;
     }
@@ -142,14 +138,12 @@
     .shot-cap { font-size: 13px; color: var(--ink2); text-align: center; padding: 2px 4px 4px; }
     .shot-cap strong { color: var(--ink); display: block; font-size: 14px; }
 
-    /* Features Grid */
     .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
     .feat { background: var(--s1); border-radius: 18px; padding: 22px; }
     .feat-icon { font-size: 20px; margin-bottom: 10px; color: var(--mint); }
     .feat h3 { font-size: 16.5px; margin-bottom: 6px; }
     .feat p { font-size: 14px; color: var(--ink2); }
 
-    /* Comparison Table */
     .table-wrap { overflow-x: auto; background: var(--s1); border-radius: 20px; padding: 8px; }
     table { width: 100%; border-collapse: collapse; min-width: 600px; }
     th, td { padding: 14px 16px; text-align: left; font-size: 14px; }
@@ -159,7 +153,6 @@
     td:nth-child(2) { color: var(--muted); }
     td:nth-child(3) { color: var(--mint); font-weight: 600; }
 
-    /* Architecture pills */
     .spec-strip {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
     }
@@ -189,7 +182,7 @@
         <a href="#beta">Join Beta</a>
         <a href="#screens">Screenshots</a>
         <a href="#compare">Compare</a>
-        <a href="#features">Features</a>
+        <a href="#features">v10 Features</a>
         <a href="privacy-policy.html">Privacy</a>
         <a class="nav-cta" href="#beta">Try Free</a>
       </div>
@@ -198,21 +191,21 @@
 
   <main class="container">
     <header class="hero">
-      <div class="eyebrow"><span class="dot"></span>Free Android Beta · Zero Ads · Zero Subscriptions</div>
+      <div class="eyebrow"><span class="dot"></span>MintMail v10.0 · Free Android Beta · Open-Source Auto-Filters</div>
       <h1>Email that opens in <span>0ms</span>.<br>Credentials stay on your phone.</h1>
       <p class="subtitle">
-        MintMail is a fast, local-first Android email client built in Kotlin &amp; Jetpack Compose — replacing paywalled cloud-proxy mail apps with native SQLite FTS5 search, transparent sender screening, and calm 10-second Undo.
+        MintMail v10 is a fluid, local-first Android email client in Kotlin &amp; Jetpack Compose — pairing spring-physics motion, RFC 5322 threading, on-device OAuth 2.0 PKCE, and open-source auto-filters (EasyPrivacy, Sieve &amp; Mozilla ISPDB) with zero cloud proxies.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://groups.google.com/g/attrig">1. Join Tester Group</a>
         <a class="btn btn-secondary" href="https://play.google.com/apps/testing/com.mintmail.client">2. Opt In on Google Play</a>
-        <a class="btn btn-ghost" href="https://github.com/AttriApps/mint-mail-/issues/new">Report Feedback</a>
+        <a class="btn btn-ghost" href="https://github.com/AttriApps/mint-mail-/releases">Direct APK (v10.0)</a>
       </div>
       <div class="trust-strip">
-        <span>✓ 1.75 MB Play Install</span>
-        <span>✓ Android Keystore AES-256-GCM</span>
-        <span>✓ 100% Local SQLite FTS5</span>
-        <span>✓ 5,000-Thread No-Login Demo Mode</span>
+        <span>✓ 1.89 MB Tiny Footprint</span>
+        <span>✓ 70+ EasyPrivacy Trackers Stripped</span>
+        <span>✓ RFC 5228 Sieve &amp; Mozilla ISPDB</span>
+        <span>✓ Emerald Dark · Mint Light · System Themes</span>
       </div>
       <div class="banner-wrap">
         <img src="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/feature-graphic-1024x500.png" alt="MintMail Feature Banner">
@@ -247,29 +240,29 @@
           </div>
         </div>
         <div class="demo-callout">
-          <strong>No email account required to test:</strong> On first launch, tap <strong>"Explore Demo Inbox (Offline 5,000 Threads)"</strong> to benchmark 60fps scrolling across 5,000 realistic threads (long quotes, RTL Arabic &amp; Hebrew, broken newsletter HTML, multi-attachments), swipe-left 10s Undo, swipe-right 3-option Screener, and instant FTS5 search without typing a single password.
+          <strong>No email account required to test:</strong> Complete the 3-step onboarding and tap <strong>"5K Demo Inbox"</strong> to benchmark 60fps scrolling, spring animations, open-source filtering, swipe-left 10s Undo, swipe-right 3-option Screener, and instant FTS5 search across 5,000 realistic threads without typing a single password.
         </div>
       </div>
     </section>
 
     <section id="screens">
       <div class="sec-head">
-        <div class="sec-tag">Antigravity Visual System</div>
-        <h2>Weightless surfaces. Zero toolbar clutter.</h2>
-        <p>Built with strictly 3 tonal obsidian-emerald surfaces, zero drop shadows, zero 1dp row dividers, tabular timestamps, and thumb-ergonomic bottom navigation.</p>
+        <div class="sec-tag">Antigravity Motion System</div>
+        <h2>Weightless surfaces. Fluid spring physics.</h2>
+        <p>Built with 3 tonal surfaces (Emerald Dark &amp; Mint Light), 90 GPU-accelerated motion hooks, shimmer skeletons, bouncy swipes, tabular timestamps, and thumb-ergonomic bottom navigation.</p>
       </div>
       <div class="shots-grid">
         <div class="shot-card">
           <img src="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/screenshot-1-inbox.png" alt="MintMail Weightless Inbox">
-          <div class="shot-cap"><strong>0ms Local-First Inbox</strong>At most 1 status chip per row &amp; 10s Archive Undo</div>
+          <div class="shot-cap"><strong>0ms Threaded Inbox</strong>RFC 5322 stacking, animateItem springs &amp; live 10s Undo</div>
         </div>
         <div class="shot-card">
           <img src="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/screenshot-2-screener.png" alt="MintMail Transparent Screener">
-          <div class="shot-cap"><strong>Transparent Screener</strong>Swipe right → Inbox, Feed, or Mute with inspectable rules</div>
+          <div class="shot-cap"><strong>Open-Source Auto-Filters</strong>6 curated packs, Sieve import &amp; 3-option Screener</div>
         </div>
         <div class="shot-card">
           <img src="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/screenshot-3-reader.png" alt="MintMail Privacy Reader">
-          <div class="shot-cap"><strong>Hardened Privacy Reader</strong>Trackers stripped, quotes collapsed, top attachment strip</div>
+          <div class="shot-cap"><strong>Hardened Privacy Reader</strong>70+ trackers stripped, Light Paper toggle &amp; 1-tap Auto-Filter</div>
         </div>
         <div class="shot-card">
           <img src="https://raw.githubusercontent.com/AttriApps/mint-mail-/main/assets/screenshot-4-search.png" alt="MintMail SQLite FTS5 Search">
@@ -281,8 +274,8 @@
     <section id="compare">
       <div class="sec-head">
         <div class="sec-tag">Why Switch</div>
-        <h2>How MintMail beats paid cloud-proxy mail apps</h2>
-        <p>Restraint, sync discipline, and honest on-device privacy — without dark patterns or subscription gates.</p>
+        <h2>How MintMail v10 beats paid cloud-proxy mail apps</h2>
+        <p>Restraint, sync discipline, open-source standards, and honest on-device privacy — without dark patterns or subscription gates.</p>
       </div>
       <div class="table-wrap">
         <table>
@@ -290,16 +283,16 @@
             <tr>
               <th>Dimension</th>
               <th>Typical Paid Mail Apps</th>
-              <th>MintMail</th>
+              <th>MintMail v10.0</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Account credentials</td><td>Cloud-proxied on vendor servers</td><td>100% on-device (Android Keystore AES-256-GCM)</td></tr>
-            <tr><td>Sender screening</td><td>Opaque classifier + monthly paywall</td><td>Inspectable local rules (Inbox · Feed · Mute)</td></tr>
+            <tr><td>Account credentials</td><td>Cloud-proxied on vendor servers</td><td>100% on-device (Android Keystore AES-256-GCM + OAuth 2.0 PKCE)</td></tr>
+            <tr><td>Automatic filters</td><td>Opaque classifier + monthly paywall</td><td>6 Open-Source Packs + RFC 5228 Sieve + GitHub Blocklist Sync</td></tr>
             <tr><td>Offline search</td><td>Slow across accounts or requires network</td><td>Native SQLite FTS5 across all accounts &amp; bodies</td></tr>
-            <tr><td>Snooze &amp; Send Later</td><td>Relies on vendor cloud servers</td><td>Honest local scheduling via Android WorkManager</td></tr>
-            <tr><td>Tracking pixels</td><td>Remote pixels often load automatically</td><td>1×1 pixels stripped + per-sender image allowlists</td></tr>
-            <tr><td>AI assistant</td><td>Aggressive upsells &amp; forced cloud prompts</td><td>Optional BYOK AI (OFF by default, never auto-sends)</td></tr>
+            <tr><td>Conversation threading</td><td>Cluttered or inconsistent across IMAP</td><td>RFC 5322 References/In-Reply-To grouping + 1-tap Reader switcher</td></tr>
+            <tr><td>Tracking pixels</td><td>Remote pixels often load automatically</td><td>70+ EasyPrivacy/PixelBlock trackers stripped + per-sender allowlists</td></tr>
+            <tr><td>AI assistant</td><td>Aggressive upsells &amp; forced cloud prompts</td><td>Optional BYOK or Free Local PC Ollama AI (OFF by default)</td></tr>
             <tr><td>Pricing &amp; ads</td><td>Subscriptions, upsells &amp; telemetry</td><td>Free core email · Zero ads · Zero telemetry</td></tr>
           </tbody>
         </table>
@@ -309,33 +302,34 @@
     <section id="features">
       <div class="sec-head">
         <div class="sec-tag">Built for Real Daily Email</div>
-        <h2>Everything fast, calm, and private</h2>
+        <h2>Everything fast, fluid, and open-standard</h2>
       </div>
       <div class="feat-grid">
-        <div class="feat"><div class="feat-icon">⚡</div><h3>Persistent Pooled IMAP &amp; Delta Sync</h3><p>Reuses warm TLS connections with bounded concurrency and delta UID sync — no 27-handshake stalls or full-screen loading spinners.</p></div>
-        <div class="feat"><div class="feat-icon">🧭</div><h3>Inspectable "Why Here" Rules</h3><p>Every message explains why it arrived in Inbox, Feed, or Screener (reply history, List-Unsubscribe, OTP code, or explicit rule) — editable in 1 tap.</p></div>
-        <div class="feat"><div class="feat-icon">↩</div><h3>10-Second Reversible Undo</h3><p>Swipe left to archive, mute threads, or unsubscribe without modal confirmation popups — stay reversible for a full 10 seconds.</p></div>
-        <div class="feat"><div class="feat-icon">🛡</div><h3>Hardened Dark-Mode HTML Reader</h3><p>Auto-fixes broken dark-on-dark newsletters, constrains wide tables, preserves CID inline images, collapses quoted history, and pins attachments at the top.</p></div>
-        <div class="feat"><div class="feat-icon">📦</div><h3>LRU Attachment Cache &amp; Encrypted Vault</h3><p>Bounded disk cache (`50 / 150 / 500 MB`) plus PIN-encrypted `.gkvault` backup &amp; restore between Android and desktop.</p></div>
-        <div class="feat"><div class="feat-icon">🔑</div><h3>Optional BYOK AI (OFF by Default)</h3><p>Want thread summaries or draft replies? Paste your own OpenAI-compatible API key in Settings — device-direct, zero middleman, never auto-sends.</p></div>
+        <div class="feat"><div class="feat-icon">🛡</div><h3>6 Open-Source Auto-Filter Packs</h3><p>Toggle EasyPrivacy/PixelBlock (70+ trackers), Disposable Burner Shield (85+ domains), RFC 2369 Auto-Feed, Finance Guard, Punycode Anti-Phish &amp; Social Tamer locally.</p></div>
+        <div class="feat"><div class="feat-icon">📜</div><h3>RFC 5228 Sieve &amp; Mozilla ISPDB</h3><p>Import/export standard Sieve scripts (Thunderbird, Fastmail, Proton), sync GitHub open-source blocklists, and auto-discover custom IMAP/SMTP via Mozilla ISPDB.</p></div>
+        <div class="feat"><div class="feat-icon">✨</div><h3>90 Spring Motion Hooks &amp; Themes</h3><p>Smooth tab &amp; settings transitions, Compose 1.7 animateItem rows, shimmer loading skeletons, live 10s Undo countdown, plus Emerald Dark, Mint Light &amp; System themes.</p></div>
+        <div class="feat"><div class="feat-icon">🔐</div><h3>On-Device OAuth 2.0 PKCE + XOAUTH2</h3><p>Sign in directly to Google/Gmail &amp; Microsoft/Outlook with native XOAUTH2 &amp; silent auto-refresh — zero middleman servers ever see your tokens.</p></div>
+        <div class="feat"><div class="feat-icon">🧵</div><h3>RFC 5322 Threading &amp; Draft Safety</h3><p>Multi-message conversation stacking, 1-tap Light Paper newsletter reading, automatic SQLite draft recovery, and 1-tap Empty Trash/Junk IMAP purge.</p></div>
+        <div class="feat"><div class="feat-icon">🦙</div><h3>Optional BYOK &amp; Free Local Ollama AI</h3><p>Want thread summaries or editable reply drafts? Point MintMail directly at OpenAI or your own PC's local Ollama server — $0 cloud bill, never auto-sends.</p></div>
       </div>
     </section>
 
     <section>
       <div class="spec-strip">
-        <div class="spec"><div class="spec-val">1.75 MB</div><div class="spec-lbl">Play Store Install Size</div></div>
-        <div class="spec"><div class="spec-val">&lt;5 ms</div><div class="spec-lbl">SQLite FTS5 Search</div></div>
-        <div class="spec"><div class="spec-val">API 36</div><div class="spec-lbl">Android 16 Target SDK</div></div>
-        <div class="spec"><div class="spec-val">0</div><div class="spec-lbl">Ads, Trackers &amp; Cloud Proxies</div></div>
+        <div class="spec"><div class="spec-val">1.89 MB</div><div class="spec-lbl">Signed Release APK</div></div>
+        <div class="spec"><div class="spec-val">43 / 43</div><div class="spec-lbl">Automated Local Tests</div></div>
+        <div class="spec"><div class="spec-val">70+</div><div class="spec-lbl">Open-Source Trackers Stripped</div></div>
+        <div class="spec"><div class="spec-val">0</div><div class="spec-lbl">Ads, Paywalls &amp; Cloud Proxies</div></div>
       </div>
     </section>
 
     <footer>
       <div class="foot-inner">
-        <div><strong>MintMail</strong> · Package <code>com.mintmail.client</code> · Attri Apps</div>
+        <div><strong>MintMail v10.0</strong> · Package <code>com.mintmail.client</code> · Attri Apps</div>
         <div class="foot-links">
           <a href="privacy-policy.html">Privacy Policy</a>
           <a href="https://github.com/AttriApps/mint-mail-">GitHub Repo</a>
+          <a href="https://github.com/AttriApps/mint-mail-/releases">Releases</a>
           <a href="https://github.com/AttriApps/mint-mail-/issues">Report a Bug</a>
           <a href="mailto:mohitattrig5@gmail.com">mohitattrig5@gmail.com</a>
         </div>
