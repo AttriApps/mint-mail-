@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12-17",
+  "redeemUrl": "https://attriapps.github.io/mint-mail-/redeem.html",
+  "codes": [
+    {
+      "code": "MINT-FOUNDER-2026",
+      "tier": "Founding Supporter",
+      "emoji": "🏆",
+      "perks": "Unlocks Obsidian Gold, Midnight Sapphire & Royal Amethyst themes + Founding Supporter badge forever",
+      "message": "Welcome Founding Supporter! Obsidian Gold, Midnight Sapphire & Royal Amethyst themes unlocked.",
+      "active": true
+    },
+    {
+      "code": "MINT-VIP-GITHUB",
+      "tier": "GitHub VIP",
+      "emoji": "✨",
+      "perks": "Exclusive VIP pass for GitHub visitors & early community testers",
+      "message": "GitHub Community VIP unlocked! Enjoy all exclusive themes, VIP badge & early-access perks.",
+      "active": true
+    },
+    {
+      "code": "MINT-BETA-EARLY",
+      "tier": "Beta Pioneer",
+      "emoji": "🚀",
+      "perks": "Thank-you pass for MintMail Android beta testers",
+      "message": "Beta Pioneer VIP unlocked! Thank you for testing MintMail early.",
+      "active": true
+    },
+    {
+      "code": "MINT-REDDIT-VIP",
+      "tier": "Reddit Insider",
+      "emoji": "🔥",
+      "perks": "Special community VIP pass shared on Reddit",
+      "message": "Reddit Insider VIP unlocked! All exclusive themes & Founding perks are yours.",
+      "active": true
+    }
+  ]
+}
