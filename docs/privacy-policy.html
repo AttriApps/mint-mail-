@@ -6,39 +6,79 @@
   <title>MintMail Privacy Policy</title>
   <style>
     :root { color-scheme: dark; }
-    body { margin: 0; padding: 32px 20px 64px; background: #080B0A; color: #ECF3EF; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      background: #080B0A;
+      color: #ECF3EF;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
     main { max-width: 760px; margin: 0 auto; }
     h1 { color: #34D399; font-size: 28px; margin-bottom: 6px; }
     h2 { color: #F1F7F4; font-size: 18px; margin-top: 28px; }
     p, li { color: #B4C6BD; font-size: 15px; }
-    .card { background: #0F1512; border-radius: 16px; padding: 18px 20px; margin: 18px 0; }
+    .card {
+      background: #0F1512;
+      border: 1px solid #1E2E26;
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
     .meta { color: #6B8076; font-size: 13px; }
     a { color: #34D399; }
+    code { color: #A7F3D0; }
   </style>
 </head>
 <body>
   <main>
     <h1>MintMail Privacy Policy</h1>
-    <p class="meta">Effective Date: December 10, 2026 · Package ID: <code>com.mintmail.client</code></p>
-    <div class="card"><strong>Short Version:</strong> MintMail is a 100% local-first email client. Your email credentials, messages, screening rules, and search index stay exclusively on your Android device. We operate zero cloud proxy servers, display zero ads, and collect zero telemetry.</div>
+    <p class="meta">Effective Date: December 16, 2026 · Developer: Attri Apps · Package ID: <code>com.mintmail.client</code></p>
+
+    <div class="card">
+      <strong>Short Version:</strong> MintMail is a 100% local-first email client. Your email credentials, OAuth tokens, messages, screening rules, and search index stay exclusively on your Android device. We operate zero cloud proxy servers, display zero ads, and collect zero telemetry.
+    </div>
+
     <h2>1. Information We Do NOT Collect</h2>
     <ul>
       <li>We do <strong>not</strong> collect, store, or transmit your email addresses, passwords, OAuth tokens, or message contents to any developer-controlled server.</li>
       <li>We do <strong>not</strong> include advertising SDKs, third-party analytics trackers, crash-harvesting SDKs, or behavioral profiling.</li>
       <li>We do <strong>not</strong> sell, rent, or share user data with any third party.</li>
     </ul>
-    <h2>2. Direct Mail Server Connections</h2>
-    <p>MintMail connects directly from your Android device to the IMAP and SMTP email servers you configure over encrypted TLS connections. Authentication credentials are encrypted locally using Android Keystore hardware-backed AES-256-GCM encryption.</p>
-    <h2>3. Local Storage &amp; Offline Search</h2>
-    <p>Email metadata, cached message bodies, SQLite FTS5 search indexes, screening rules, per-sender image allowlists, templates, and downloaded attachments stay inside your app's private Android sandbox with cloud auto-backup disabled.</p>
-    <h2>4. Tracking Pixel &amp; Remote Image Protection</h2>
-    <p>By default, MintMail strips 1x1 web tracking pixels and blocks remote images in HTML emails until you explicitly load them or allowlist a specific sender.</p>
-    <h2>5. Optional Bring-Your-Own-Key (BYOK) AI</h2>
-    <p>MintMail's optional AI assistant is turned <strong>OFF by default</strong>. If you manually enable it and supply your own API key in Settings, selected message text is sent directly from your device to the provider you configured solely on demand. MintMail never proxies these calls and never auto-sends emails.</p>
-    <h2>6. Data Deletion</h2>
-    <p>Removing an account inside MintMail immediately deletes its credentials and cached messages. Uninstalling MintMail permanently deletes all locally stored app data.</p>
-    <h2>7. Contact</h2>
-    <p>For privacy questions or support requests, contact: <a href="mailto:mohitattrig5@gmail.com">mohitattrig5@gmail.com</a>.</p>
+
+    <h2>2. Google API Services &amp; Gmail Data (Limited Use Disclosure)</h2>
+    <div class="card">
+      <p style="margin:0;">MintMail's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    </div>
+    <ul>
+      <li><strong>Scopes Requested:</strong> When you choose <em>Continue with Google / Gmail</em>, MintMail requests <code>https://mail.google.com/</code> (to read, organize, archive, delete, and send Gmail messages directly via Google's official encrypted IMAP/SMTP XOAUTH2 servers), plus <code>openid</code>, <code>email</code>, and <code>profile</code> (to identify your connected Gmail address in the account switcher).</li>
+      <li><strong>On-Device Only &amp; Zero Cloud Proxy:</strong> MintMail performs OAuth 2.0 PKCE authentication directly on your Android device. Access and refresh tokens are encrypted locally inside Android Keystore (AES-256-GCM) and are transmitted solely to Google's official servers (<code>oauth2.googleapis.com</code>, <code>imap.gmail.com</code>, <code>smtp.gmail.com</code>).</li>
+      <li><strong>No AI / ML Model Training:</strong> MintMail does <strong>not</strong> use Google Workspace APIs or Gmail user data to develop, improve, or train generalized artificial intelligence (AI) or machine learning (ML) models.</li>
+      <li><strong>No Human Access &amp; No Ads:</strong> No developer or third party can view your Gmail messages, and Gmail data is never used for advertising or profiling.</li>
+      <li><strong>Revocation:</strong> You may disconnect your Gmail account inside MintMail Settings at any time (immediately erasing stored tokens and local cache), or revoke access directly at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>3. Direct Mail Server Connections</h2>
+    <p>MintMail connects directly from your Android device to the IMAP and SMTP email servers you configure (such as Gmail, Outlook, Fastmail, cPanel, or custom domains) over encrypted TLS connections. Authentication credentials and OAuth tokens are encrypted locally using Android Keystore hardware-backed AES-256-GCM encryption.</p>
+
+    <h2>4. Local Storage &amp; Offline Search</h2>
+    <p>Email metadata, cached message bodies, full-text search indexes (SQLite FTS5), screening rules, per-sender image allowlists, templates, private notes, and downloaded attachments are stored locally inside your app's private Android storage sandbox with field-level AES-256-GCM encryption. Android cloud auto-backup is explicitly disabled (<code>android:allowBackup="false"</code>) to prevent unencrypted backup leaks.</p>
+
+    <h2>5. Tracking Pixel, Safe Link &amp; Remote Image Protection</h2>
+    <p>By default, MintMail strips 1x1 web tracking pixels, cleans URL tracking parameters locally, warns on suspicious/phishing links before opening, and blocks remote images in HTML emails until you explicitly load them or allowlist a specific sender.</p>
+
+    <h2>6. Optional Bring-Your-Own-Key (BYOK) AI</h2>
+    <p>MintMail's optional AI assistant is turned <strong>OFF by default</strong>. If you manually enable it and supply your own local Ollama URL or personal API key in Settings, selected message text is sent directly from your device to the endpoint you configured solely when you explicitly tap "Summarize" or "Draft reply". MintMail never proxies these calls, never auto-sends emails, and never submits Gmail data to train third-party AI models.</p>
+
+    <h2>7. Encrypted Backups (.gkvault)</h2>
+    <p>If you choose to export an encrypted <code>.gkvault</code> backup file, it is encrypted locally on-device with a passphrase you select (AES-256-GCM + PBKDF2) and saved only where you direct via Android's document picker.</p>
+
+    <h2>8. Data Deletion</h2>
+    <p>Removing an account inside MintMail immediately deletes its credentials, OAuth tokens, cached messages, and local index entries from your device. Uninstalling MintMail permanently deletes all locally stored app data.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy questions, data inquiries, or support requests, contact: <a href="mailto:mohitattrig5@gmail.com">mohitattrig5@gmail.com</a> or <a href="mailto:mohit111help@gmail.com">mohit111help@gmail.com</a>.</p>
+    <p><a href="index.html">&larr; Back to MintMail Homepage</a></p>
   </main>
 </body>
 </html>
